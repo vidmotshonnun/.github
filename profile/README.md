@@ -1,5 +1,5 @@
-# 👋 Sýnidæmi 
-
+# 👋 Sýnidæmi (í endurvinnslu)
+<!--
 Hér er hægt að skoða verkefni nemenda í vefþróun á tölvubraut Upplýsingatæknskólans.  
 
 ### 🧙 VEFÞ1VG vefgrunnur
@@ -36,7 +36,7 @@ Haust 2022
 - [Kvikmyndaspjallið](http://nemodemo.pythonanywhere.com/)
 
 ---
-
+-->
 <!--
 
 **Here are some ideas to get you started:**
