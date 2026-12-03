@@ -1,4 +1,4 @@
-# 👋 Sýnidæmi (í endurvinnslu)
+# 👋 í vinnslu
 <!--
 Hér er hægt að skoða verkefni nemenda í vefþróun á tölvubraut Upplýsingatæknskólans.  
 
