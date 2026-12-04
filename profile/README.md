@@ -64,8 +64,36 @@
 * **Rými (White Space):** Rými í kringum einingar eykur læsileika og minnkar upplýsingaálag.
 
 ---
-<!--
 
+Heimildir:
+
+### 1. **10 Usability Heuristics (Nielsen Norman Group)**
+* **Vefslóð:** [Nielsen Norman Group - 10 Usability Heuristics](https://www.nngroup.com/articles/ten-usability-heuristics/)
+* **Umfjöllun:** Meginreglur Jakobs Nielsen um **nothæfi og viðmótsrýni**. Þær ná yfir sýnileika kerfisstöðu, samræmi við raunheiminn, stjórn og frelsi notandans, forvarnir gegn villum, skýrleika og lágmarkun minnisálags.
+
+### 2. **Laws of UX (Sálfræðileg lögmál í viðmótshönnun)**
+* **Vefslóð:** [Laws of UX - Home](https://lawsofux.com/)
+* **Umfjöllun:** Safn Jon Yablonski um **sálfræðilegar meginreglur** sem stýra skynjun og hegðun notenda í stafrænum viðmótum. Þar á meðal eru *Hick's Law* (valkostaálag), *Fitts's Law* (stærð og fjarlægð skotmarks), *Jakob's Law* (væntingar um staðla), *Miller's Law* (skammvinn minnisálag) og *Peak-End Rule*.
+
+### 3. **Google Material Design 3 (M3 Expressive)**
+* **Vefslóð:** [Google Material Design 3](https://m3.material.io/)
+* **Umfjöllun:** Opinn hönnunarstaðall frá Google fyrir viðmótshönnun á mörgum tækjagerðum. Kerfið skilgreinir **litakerfi (color roles)**, hreyfikerfi (motion physics), sveigjanlega týpógrafíu (Google Sans Flex) og tækjafjölbreytni.
+
+### 4. **Apple Human Interface Guidelines (HIG)**
+* **Vefslóð:** [Apple Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines/)
+* **Umfjöllun:** Viðmótsreglur Apple sem veita leiðbeiningar um **skipulag, týpógrafíu, liti, viðmótseiningar (components)** og samskiptaleiðir (gestures, pointing devices) þvert á öll stýrikerfi Apple (iOS, macOS, visionOS o.fl.).
+
+### 5. **Refactoring UI**
+* **Vefslóð:** [Refactoring UI](https://refactoringui.com/)
+* **Umfjöllun:** Hagnýt handbók eftir Adam Wathan og Steve Schoger sem kennir **sjónrænt stigveldi (visual hierarchy)**, rétta notkun á auðu rými (white space), litavali (HSL), letri og rammafækkun.
+
+### 6. **Figma for Education**
+* **Vefslóð:** [Figma for Education](https://www.figma.com/education/)
+* **Umfjöllun:** Frí kennslutól og hönnunarhugbúnaður fyrir skóla til að kenna **víramyndir (wireframing)**, gagnvirkar prótótýpur og samvinnu í viðmótshönnun.
+
+---
+
+<!--
 💡 🧙 🌈 🍿 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 
 -->
