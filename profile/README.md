@@ -64,12 +64,8 @@
 * **Rými (White Space):** Rými í kringum einingar eykur læsileika og minnkar upplýsingaálag.
 
 ---
+<!--
 
-💡 
-### 🧙 VEFÞ1VG vefgrunnur
+💡 🧙 🌈 🍿 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 
-### 🌈  VEFÞ2VH vefhönnun
-
-###  VEFÞ2VF vefforritun
-
-🍿 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
+-->
