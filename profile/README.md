@@ -6,7 +6,7 @@
    Hönnunin ætti alltaf að halda notendum upplýstum um hvað er að gerast í kerfinu með viðeigandi og tímabærri endurgjöf.
 
 2. **Samræmi milli kerfis og raunheims (Match Between System and the Real World)**  
-   Hönnunin ætti að tala tungumál notandans með því að nota orð, orðasambönd og hugtök sem eru honum tam, frekar en tæknilegt fagmál. Fylgja ætti venjum raunheimsins þannig að upplýsingar birtist í eðlilegri og rökréttri röð.
+   Hönnunin ætti að tala tungumál notandans með því að nota orð, orðasambönd og hugtök sem eru honum töm, frekar en tæknilegt fagmál. Fylgja ætti venjum raunheimsins þannig að upplýsingar birtist í eðlilegri og rökréttri röð.
 
 3. **Stjórn og frelsi notandans (User Control and Freedom)**  
    Notendur framkvæma oft aðgerðir fyrir slysni. Þeir þurfa skýrt merktan „neyðarútgang“ (t.d. hnappa eins og *Undo*, *Cancel* eða *Hætta við*) til að geta rekið sig til baka án flókinna ferla.
