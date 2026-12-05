@@ -1,7 +1,7 @@
 # 👋 í vinnslu
 
-<!-- kynning kemur hér
+<!-- kynning kemur hér -->
 
-## 👩‍💻 [Viðmótsreglurnar 10](27_VIDMOH05AU/vidmot_10.md)
+## 👩‍💻 [Viðmótsreglurnar 10](vidmot_10.md)
 
--->
+
